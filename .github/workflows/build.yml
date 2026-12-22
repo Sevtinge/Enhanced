@@ -6,6 +6,7 @@ on:
 permissions:
   actions: read
   contents: read
+  packages: read
 
 jobs:
   build:
@@ -14,8 +15,8 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v7
         with:
-          submodules: recursive
-          token: ${{ secrets.SUBMODULE_TOKEN }}
+          submodules: ${{ secrets.SUBMODULE_TOKEN != '' }}
+          token: ${{ secrets.SUBMODULE_TOKEN || secrets.GITHUB_TOKEN }}
       - name: Update Package Version from Tag
         if: github.ref_type == 'tag'
         uses: BellCubeDev/update-package-version-by-release-tag@v2
@@ -26,7 +27,7 @@ jobs:
       - name: Run Build Pipeline
         uses: ./.github/actions/node-build
         with:
-          package-token: ${{ secrets.PACKAGE_TOKEN }}
+          package-token: ${{ secrets.PACKAGE_TOKEN || secrets.GITHUB_TOKEN }}
           build-command: npm run build
           extra-command: test -s dist/Biliverse.Enhanced.yaml
       - name: Upload Build Artifact
