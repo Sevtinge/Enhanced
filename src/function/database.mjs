@@ -472,14 +472,14 @@ export default {
 						tab_id: "1028",
 					},
 					2280: {
-						img: "https://github.com/Biliverse/Enhanced/raw/main/src/assets/icon_rounded.png",
+						img: "https://github.com/Sevtinge/Enhanced/raw/main/src/assets/icon_rounded.png",
 						title: "校园",
 						url: "bilibili://campus/home_tab",
 						rid: "2280",
 						tab_id: "school",
 					},
 					136117: {
-						img: "https://github.com/Biliverse/Enhanced/raw/main/src/assets/icon_rounded.png",
+						img: "https://github.com/Sevtinge/Enhanced/raw/main/src/assets/icon_rounded.png",
 						title: "新征程",
 						url: "bilibili://following/home_activity_tab/136117",
 						rid: "136117",
@@ -648,6 +648,64 @@ export default {
 						story_foreground_image: "http://i0.hdslb.com/bfs/app/98098cfd9349b7500c233216169d768cd536d305.png",
 						listen_background_image: "http://i0.hdslb.com/bfs/app/365848675f453e32b42567ba9e249a347a5df061.png",
 						listen_foreground_image: "http://i0.hdslb.com/bfs/app/986ee5e963237d511802c4084c83c2f228e97369.png",
+					},
+				},
+				ipad: {
+					top_left: {
+						has_recent_tab: 0,
+						url: "bilibili://root?bottom_tab_id=我的Bottom",
+						goto: 1,
+						story_background_image: "",
+						story_foreground_image: "",
+						listen_background_image: "",
+						listen_foreground_image: "",
+						game_background_image: "",
+						game_foreground_image: "",
+					},
+					tab: {
+						2036: { id: 4175 },
+						2037: { id: 4176 },
+						780: { id: 4177 },
+						545: { id: 4178 },
+						151: {
+							id: 4179,
+							uri: "bilibili://pgc/cinema",
+							tab_id: "bilibili://pgc/cinema-tab",
+						},
+					},
+					bottom: {
+						home: {
+							id: 4180,
+							icon: "http://i0.hdslb.com/bfs/archive/1ab5459ccb18c7a996315327257375be3da19886.png",
+							icon_selected: "http://i0.hdslb.com/bfs/archive/d6a45f06684562dd9cb6914007658c0cdb17bbff.png",
+						},
+						channel: {
+							id: 4181,
+							name: "分区",
+							tab_id: "region",
+						},
+						dynamic: {
+							id: 4182,
+							icon: "http://i0.hdslb.com/bfs/archive/0f15d5f5be25af29eec6f002561d5000a77cc914.png",
+							icon_selected: "http://i0.hdslb.com/bfs/archive/1d37925562cd3e7d2e5f0868f966b5b9a8b86cde.png",
+						},
+						publish: {
+							id: 670,
+							dialog_items: [617, 618, 619, 620],
+						},
+						ogv: {
+							id: 884,
+						},
+						mall: {
+							id: 242,
+						},
+						messages: {
+							id: 105,
+						},
+						mine: {
+							id: 4183,
+							uri: "bilibili://ipad_user_center/",
+						},
 					},
 				},
 			},

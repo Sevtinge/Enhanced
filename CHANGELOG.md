@@ -1,9 +1,9 @@
-# v0.6.4
+# v0.6.5
 
-### 🛠️ Bug Fixes
+### ✨ New Features
 
-  * 修复 Stash 打开应用内设置时首页白屏的问题。由于 Stash 的 `transparent` URL Rewrite 无法像本地 Mock 一样将响应指定为 `text/html`，现将设置首页映射到官网直接提供的 HTML 文件作为兼容方案（workaround），避免 GitHub Release 的 302 跳转和附件响应影响 WebView 加载。
+  * 适配 iPad 版 `/x/resource/show/tab/v2` 响应：自动识别 iPad 客户端，输出数字类型 `id`、iPad 底栏图标与 `bilibili://ipad_user_center/`，新增“分区（iPad）”底栏选项，适配 iPad `top_left` 与影视标签页，且不再向 iPad 注入 iPhone 专属的 `top` / `top_more` 字段。
 
-### 🙏 Acknowledgements
+### 🔧 Changes
 
-  * 感谢 [@007Mini](https://github.com/007Mini) 在 [#18](https://github.com/Biliverse/Enhanced/pull/18) 中报告并修复 Stash 设置首页白屏问题。
+  * 将项目中的 `Biliverse/Enhanced` 仓库与发布资源链接全部迁移至 `Sevtinge/Enhanced`。
